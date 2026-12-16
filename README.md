@@ -4,14 +4,14 @@
 
 ## 中文
 
-AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为 **V1.7.4**（`1.7.4.0001`），适用于 **PixInsight 1.9.5**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
+AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为 **V1.9.0**（`1.9.0.0006`），适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
 
 **请在完成色彩平衡和 BXT 后、拉伸之前使用，图像须保持线性。**
 
 | 平台 | 安装包 |
 | --- | --- |
-| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.7.4.0001-macos-arm64.zip) |
-| Windows x64 | [下载 Windows 版](AstroDiffraction-1.7.4.0001-windows-x64.zip) |
+| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0006-macos-arm64.zip) |
+| Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0006-windows-x64.zip) |
 
 暂不提供 Linux 或 Intel Mac 安装包。
 
@@ -30,6 +30,10 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为
 
 ### 最近更新
 
+**V1.9.0** 支持 L/RGB 联动输出，改善了亮星星芒向外渐隐的效果。亮星增宽默认为 0.30。单片、双片和 JWST 的默认强度分别为 3.00、1.00 和 0.50。切换光学结构时，如果强度仍为上一种结构的默认值，程序会自动切换到新默认值。
+
+可见门槛先筛选星点，数量上限再限制渲染颗数，设为 0 表示不限。双片、JWST 或大像素尺寸下，少数亮星也可能触发耗时的远场计算。试调时可选“轻量 · 30 颗短芒”，跳过远场扩展。
+
 - **V1.7.4**：在界面上增加常驻的使用时机提示。
 - **V1.7.3**：修复“撤回星芒”后的历史记录；再次生成时不再累积旧的 AD 步骤。
 - **V1.7.2**：提高大核和远场采样精度，加快首次计算。
@@ -40,20 +44,22 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为
 
 “使用已解析的坐标（需要联网）”默认启用。检测星点时，模块会通过 HTTPS 查询 CDS/VizieR 的 Bright Star、Tycho-2 和补充 Gaia DR3 星表。请求包含天区坐标、范围和星等条件等检索信息，**不上传图像、文件名或本机路径，也没有遥测或使用跟踪**。服务及代理可见来源 IP 等常规连接信息。关闭该选项后使用本地图像检测；打开界面本身不会发起查询。
 
+查询可能访问以下镜像地址。`vizier.cds.unistra.fr`, `vizier.idia.ac.za`, `vizier.cfa.harvard.edu`。模块检查 HTTPS 证书、主机名和返回表格的内容。动态查询结果没有独立的发布方校验和。
+
 星表数据仅缓存在内存中，Gaia 缓存最多保留十分钟。用户预设保存在 Windows 的 `%LOCALAPPDATA%\AstroDiffraction` 或 macOS 的 `~/Library/Application Support/AstroDiffraction`。大型 FFT 按需使用系统临时目录，完成或取消后清理。模块不启动外部程序、不自行安装其他软件，也不请求管理员权限。
 
 使用与隐私说明、第三方声明和许可证随安装包提供，位于 `doc/tools/AstroDiffraction/`。打开其中的 `AstroDiffraction.html` 即可离线阅读。
 
 ## English
 
-AstroDiffraction adds diffraction spikes to images in PixInsight. The current version is **V1.7.4** (`1.7.4.0001`) for **PixInsight 1.9.5**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
+AstroDiffraction adds diffraction spikes to images in PixInsight. The current version is **V1.9.0** (`1.9.0.0006`) for **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
 
 **Use it after color balance and BXT, before stretching, while the image is still linear.**
 
 | Platform | Package |
 | --- | --- |
-| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.7.4.0001-macos-arm64.zip) |
-| Windows x64 | [Download for Windows](AstroDiffraction-1.7.4.0001-windows-x64.zip) |
+| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0006-macos-arm64.zip) |
+| Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0006-windows-x64.zip) |
 
 Linux and Intel Mac packages are not available.
 
@@ -72,6 +78,10 @@ For manual installation, extract the entire ZIP and search its `bin/` directory 
 
 ### Recent updates
 
+**V1.9.0** adds linked L/RGB output and smoother fading along bright-star spikes. Bright-star widening defaults to 0.30. Single vanes, double vanes and JWST use strengths of 3.00, 1.00 and 0.50 respectively. Switching optics adopts the new default if the strength still matches the previous default.
+
+The visibility threshold filters stars first. The count limit then caps the number rendered (0 means unlimited). With double vanes, JWST or large pixels, even a few bright stars can trigger costly far-field calculations. For quick trials, the 30-star short-spike preset skips far-field extension.
+
 - **V1.7.4**: adds a permanent reminder of when to use the process.
 - **V1.7.3**: fixes history handling when retracting spikes, so generating again does not accumulate old AD steps.
 - **V1.7.2**: improves large-kernel and far-field sampling accuracy and speeds up the first calculation.
@@ -81,6 +91,8 @@ Older packages, modules and signatures are kept in [archive/](archive/). PixInsi
 ### Network and privacy
 
 The solved-coordinate option is enabled by default. During star detection, the module queries the Bright Star, Tycho-2 and supplementary Gaia DR3 catalogs through CDS/VizieR over HTTPS. Requests contain field coordinates, search limits and magnitude filters. **Images, filenames and local paths are not uploaded. There is no telemetry or usage tracking.** The service and any proxy can see ordinary connection metadata, such as the source IP. Disable this option to use local image detection. Opening the interface alone does not make a query.
+
+Queries may use these mirrors — `vizier.cds.unistra.fr`, `vizier.idia.ac.za`, `vizier.cfa.harvard.edu`. The module checks HTTPS certificates, hostnames and returned table contents. Dynamic results have no independent publisher checksum.
 
 Catalog data stays in memory; the Gaia cache lasts up to ten minutes. User presets are stored in `%LOCALAPPDATA%\AstroDiffraction` on Windows or `~/Library/Application Support/AstroDiffraction` on macOS. Large FFTs may use the system temporary directory, with cleanup after completion or cancellation. The module launches no external programs, installs no other software and requests no elevated privileges.
 

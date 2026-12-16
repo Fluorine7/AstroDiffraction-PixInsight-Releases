@@ -4,22 +4,22 @@
       <p>AstroDiffraction for PixInsight — native diffraction-spike Process by Fluorine Zhu.</p>
    </description>
    <platform os="macosx" arch="arm64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.7.4.0001-macos-arm64.zip" sha1="4f61124dfdb4f90c07d51eeab82d0f3de50f9a89" type="module" releaseDate="20261022161111">
-         <title>AstroDiffraction V1.7.4 (macOS Apple Silicon)</title>
+      <package fileName="AstroDiffraction-1.9.0.0006-macos-arm64.zip" sha1="ff960caa446c2411c581a7621755dd8ead4e53f7" type="module" releaseDate="20261216163737">
+         <title>AstroDiffraction V1.9.0.0006 (macOS Apple Silicon)</title>
          <description>
-            <p>Native PCL Process, build 1.7.4.0001. Adds a permanent framed reminder below the top command bar: use AstroDiffraction after color balance and BXT, before stretching, while the image is still linear. The reminder stays visible across parameter pages and scrolling, with bold key conditions and wrapping text.</p>
-            <p>Retains V1.7.3 history retraction and V1.7.2 sampling and performance improvements. Includes complete user documentation and third-party licenses. Installed under Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later and macOS 14 or later.</p>
+            <p>Linked L/RGB output, smoother bright-star spike falloff, a star count limit and optional short spikes. Default strengths are 3.00 for single vanes, 1.00 for double vanes and 0.50 for JWST.</p>
+            <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later and macOS 14 or later.</p>
          </description>
       </package>
    </platform>
    <platform os="windows" arch="x64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.7.4.0001-windows-x64.zip" sha1="c10cfbf2c8cd9adf03e6765cf83090eec00976ff" type="module" releaseDate="20261022162744">
-         <title>AstroDiffraction V1.7.4 (Windows x64)</title>
+      <package fileName="AstroDiffraction-1.9.0.0006-windows-x64.zip" sha1="3062a3ae49fe143db303af4d4eb750b51f7c5382" type="module" releaseDate="20261216163737">
+         <title>AstroDiffraction V1.9.0.0006 (Windows x64)</title>
          <description>
-            <p>Native PCL Process, build 1.7.4.0001. Adds a permanent framed reminder below the top command bar: use AstroDiffraction after color balance and BXT, before stretching, while the image is still linear. The reminder stays visible across parameter pages and scrolling, with bold key conditions and wrapping text.</p>
-            <p>Compiled on Windows and separately signed on macOS with the Fluorine7 CPD identity. Retains V1.7.3 history retraction and V1.7.2 sampling and performance improvements. Includes complete user documentation and third-party licenses. Installed under Process &gt; Convolution &gt; AstroDiffraction. Minimum PixInsight version on Windows x64 is 1.9.5.</p>
+            <p>Linked L/RGB output, smoother bright-star spike falloff, a star count limit and optional short spikes. Default strengths are 3.00 for single vanes, 1.00 for double vanes and 0.50 for JWST.</p>
+            <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later on Windows x64.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="Fluorine7" timestamp="2026-12-09T08:17:13.533Z" encoding="Base64">dvi8KTS9kHofCkxEltnocZiiRkopIhNfF2P683gEM/ocbcUliY2344BS2qlA4oO8ueNmz5uAt1DcWL6d+cRlAw==</Signature>
+<Signature developerId="Fluorine7" timestamp="2026-12-16T16:38:12.215Z" encoding="Base64">nwAG0gfAOeaWCROIjSaKOXsPhuZuhag9zH6rzMeJj9sOzcM37zGlpcWGjqmBI61uEK1oQIKjIWUR1V3kX45YAg==</Signature>
