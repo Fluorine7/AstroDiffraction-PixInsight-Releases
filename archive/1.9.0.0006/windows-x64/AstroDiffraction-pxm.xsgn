@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+PixInsight XML Code Signature Format - XSGN version 1.0
+Created with PixInsight software - https://pixinsight.com/
+-->
+<xsgn version="1.0" xmlns="http://www.pixinsight.com/xsgn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.pixinsight.com/xsgn http://pixinsight.com/xsgn/xsgn-1.0.xsd">
+   <CreationTime>2026-12-16T16:32:18.554Z</CreationTime>
+   <Signature version="1.0" developerId="Fluorine7">
+      <Timestamp>2026-12-16T16:32:18.545Z</Timestamp>
+      <CodeSignature encoding="Base64">+EkNskhsEtNlfC4v6XHRXxz2BEG6DctnqEvOF44o7+JAtGzR4tov0sqRtYnFD5dbud9/k/ycvMEqwOS18XU0DQ==</CodeSignature>
+   </Signature>
+</xsgn>

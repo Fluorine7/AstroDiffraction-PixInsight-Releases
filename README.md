@@ -4,14 +4,14 @@
 
 ## 中文
 
-AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为 **V1.9.0**（`1.9.0.0006`），适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
+AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为 **V1.9.0**（`1.9.0.0007`），适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
 
 **请在完成色彩平衡和 BXT 后、拉伸之前使用，图像须保持线性。**
 
 | 平台 | 安装包 |
 | --- | --- |
-| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0006-macos-arm64.zip) |
-| Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0006-windows-x64.zip) |
+| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0007-macos-arm64.zip) |
+| Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0007-windows-x64.zip) |
 
 暂不提供 Linux 或 Intel Mac 安装包。
 
@@ -29,6 +29,8 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为
 手动安装：完整解压对应平台的 ZIP，在 **Process → Modules → Install Modules** 中搜索解压包的 `bin/`。请保留模块旁的 `.xsgn` 签名文件和 `doc/tools/AstroDiffraction/` 文档目录。内置预设无需另行下载。
 
 ### 最近更新
+
+**1.9.0.0007** 将共同恒星测光与全图线性拟合进行比较。两者增益相差超过 10% 时，控制台会提示。星芒层只按增益换算，不叠加背景偏移。两张图上的星核都过曝时，无论选择哪张参考图，都使用 L 估算星核通量，并从 RGB 星翼获取可靠的颜色。
 
 **V1.9.0** 支持 L/RGB 联动输出，改善了亮星星芒向外渐隐的效果。亮星增宽默认为 0.30。单片、双片和 JWST 的默认强度分别为 3.00、1.00 和 0.50。切换光学结构时，如果强度仍为上一种结构的默认值，程序会自动切换到新默认值。
 
@@ -52,14 +54,14 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前版本为
 
 ## English
 
-AstroDiffraction adds diffraction spikes to images in PixInsight. The current version is **V1.9.0** (`1.9.0.0006`) for **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
+AstroDiffraction adds diffraction spikes to images in PixInsight. The current version is **V1.9.0** (`1.9.0.0007`) for **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
 
 **Use it after color balance and BXT, before stretching, while the image is still linear.**
 
 | Platform | Package |
 | --- | --- |
-| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0006-macos-arm64.zip) |
-| Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0006-windows-x64.zip) |
+| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0007-macos-arm64.zip) |
+| Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0007-windows-x64.zip) |
 
 Linux and Intel Mac packages are not available.
 
@@ -77,6 +79,8 @@ Linux and Intel Mac packages are not available.
 For manual installation, extract the entire ZIP and search its `bin/` directory under **Process → Modules → Install Modules**. Keep the module's `.xsgn` signature file and the `doc/tools/AstroDiffraction/` directory. Built-in presets need no separate download.
 
 ### Recent updates
+
+**1.9.0.0007** compares stellar photometry with a linear fit across the frame. The console warns when the gains differ by more than 10%. Spike layers use the gain alone, leaving the background offset untouched. If both cores are saturated, either reference uses L for flux recovery and RGB wings for colour when reliable.
 
 **V1.9.0** adds linked L/RGB output and smoother fading along bright-star spikes. Bright-star widening defaults to 0.30. Single vanes, double vanes and JWST use strengths of 3.00, 1.00 and 0.50 respectively. Switching optics adopts the new default if the strength still matches the previous default.
 
