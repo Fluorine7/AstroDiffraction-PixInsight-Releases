@@ -11,6 +11,8 @@ archive/<模块内部版本>/<平台>/
 
 当前归档的历史发布：
 
+- [macOS arm64 1.9.0.0007](1.9.0.0007/macos-arm64/)
+- [Windows x64 1.9.0.0007](1.9.0.0007/windows-x64/)
 - [macOS arm64 1.9.0.0006](1.9.0.0006/macos-arm64/)
 - [Windows x64 1.9.0.0006](1.9.0.0006/windows-x64/)
 - [macOS arm64 1.7.4.0001](1.7.4.0001/macos-arm64/)

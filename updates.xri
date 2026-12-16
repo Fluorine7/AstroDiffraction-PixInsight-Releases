@@ -4,22 +4,22 @@
       <p>AstroDiffraction for PixInsight — native diffraction-spike Process by Fluorine Zhu.</p>
    </description>
    <platform os="macosx" arch="arm64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.9.0.0007-macos-arm64.zip" sha1="5e72afc56618d97c1cc6cadbb48d6ee8d6e6a886" type="module" releaseDate="20261216170737">
-         <title>AstroDiffraction V1.9.0.0007 (macOS Apple Silicon)</title>
+      <package fileName="AstroDiffraction-1.9.0.0008-macos-arm64.zip" sha1="57798833b0ca5b8f14991bc61e17763f067eeab7" type="module" releaseDate="20261216180807">
+         <title>AstroDiffraction V1.9.0.0008 (macOS Apple Silicon)</title>
          <description>
-            <p>Linked L/RGB output now compares stellar photometry with a robust linear fit across the frame. Both reference choices share the same recovery for saturated stars. Background offsets stay out of the spike layers.</p>
+            <p>Faster first renders for long diffraction spikes. This release accelerates far-field sensor integration and parallelizes the direct rendering of large kernels. The FFT grid, wavelength sampling and per-pixel addition order are unchanged.</p>
             <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later and macOS 14 or later.</p>
          </description>
       </package>
    </platform>
    <platform os="windows" arch="x64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.9.0.0007-windows-x64.zip" sha1="a167ef02f638aa740f44ca75918b7729640f8048" type="module" releaseDate="20261216170737">
-         <title>AstroDiffraction V1.9.0.0007 (Windows x64)</title>
+      <package fileName="AstroDiffraction-1.9.0.0008-windows-x64.zip" sha1="189593ff09696ad8c863a630163e7512a0d100a0" type="module" releaseDate="20261216180807">
+         <title>AstroDiffraction V1.9.0.0008 (Windows x64)</title>
          <description>
-            <p>Linked L/RGB output now compares stellar photometry with a robust linear fit across the frame. Both reference choices share the same recovery for saturated stars. Background offsets stay out of the spike layers.</p>
+            <p>Faster first renders for long diffraction spikes. This release accelerates far-field sensor integration and parallelizes the direct rendering of large kernels. The FFT grid, wavelength sampling and per-pixel addition order are unchanged.</p>
             <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later on Windows x64.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="Fluorine7" timestamp="2026-12-16T17:07:49.258Z" encoding="Base64">ztNU8thEA//T9qw4iVTQy0LfzLDTYEekAy7+WVsz6WMWyfRmIH7Tn60YVMX2kpNS7e9zTIojU27Tp6BPL8o1DQ==</Signature>
+<Signature developerId="Fluorine7" timestamp="2026-12-16T18:08:13.747Z" encoding="Base64">GreEkUVk3R12QUXRjIDcqSWTgKrcTu10JMp0aK1E3/5HRAVruyfDIv5cId0/tpjMQNuXWjv1aAyACBciibIxDw==</Signature>
