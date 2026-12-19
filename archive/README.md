@@ -11,6 +11,7 @@ archive/<模块内部版本>/<平台>/
 
 当前归档的历史发布：
 
+- [macOS arm64 1.9.0.0011 r1（签名文件权限错误，请勿安装）](1.9.0.0011/macos-arm64/restricted-permissions-r1/)
 - [macOS arm64 1.9.0.0009](1.9.0.0009/macos-arm64/)
 - [macOS arm64 1.9.0.0008](1.9.0.0008/macos-arm64/)
 - [macOS arm64 1.9.0.0007](1.9.0.0007/macos-arm64/)
