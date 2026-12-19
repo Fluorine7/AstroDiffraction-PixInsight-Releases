@@ -4,14 +4,14 @@
 
 ## 中文
 
-AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS 版为 **1.9.0.0013**，Windows 版为 **1.9.0.0008**，适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
+AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS 和 Windows 版本均为 **1.9.0.0013**，适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
 
 **请在完成色彩平衡和 BXT 后、拉伸之前使用，图像须保持线性。**
 
 | 平台 | 安装包 |
 | --- | --- |
 | macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0013-macos-arm64.zip) |
-| Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0008-windows-x64.zip) |
+| Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0013-windows-x64.zip) |
 
 暂不提供 Linux 或 Intel Mac 安装包。
 
@@ -30,7 +30,7 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS �
 
 ### 最近更新
 
-**1.9.0.0013 (macOS)** 加快星点检测和星芒叠加。单图生成时，若图像、检测灵敏度和完整星表均未变化，工作台会复用测光结果，调整强度后再次生成更快。大幅面远场计算减少了内存占用和临时文件写入。光学采样和 L/RGB 标定保持不变，现有预设可继续使用。
+**1.9.0.0013 (macOS / Windows x64)** 加快星点检测、测光和星芒叠加。单图生成时，若图像、检测灵敏度和完整星表均未变化，工作台会复用测光结果，调整强度后再次生成更快。大幅面远场计算减少了内存占用和临时文件写入。Windows 版从 0008 升级后，内存紧张时也可将 RGB 远场衍射核分通道暂存到磁盘。光学采样和 L/RGB 标定保持不变，现有预设可继续使用。
 
 **1.9.0.0011 r2 (macOS)** 修复首次发布的 0011 安装后可能出现的 `Permission denied` 错误。已遇到该错误的用户请检查更新，安装最新版本后重启 PixInsight。模块、签名内容和星芒效果保持不变。
 
@@ -64,14 +64,14 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS �
 
 ## English
 
-AstroDiffraction adds diffraction spikes to images in PixInsight. The current versions are **1.9.0.0013** for macOS and **1.9.0.0008** for Windows. Both require **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
+AstroDiffraction adds diffraction spikes to images in PixInsight. The current version for macOS and Windows is **1.9.0.0013**. Both require **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
 
 **Use it after color balance and BXT, before stretching, while the image is still linear.**
 
 | Platform | Package |
 | --- | --- |
 | macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0013-macos-arm64.zip) |
-| Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0008-windows-x64.zip) |
+| Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0013-windows-x64.zip) |
 
 Linux and Intel Mac packages are not available.
 
@@ -90,7 +90,7 @@ For manual installation, extract the entire ZIP and search its `bin/` directory 
 
 ### Recent updates
 
-**1.9.0.0013 (macOS)** Faster star detection and spike rendering on Apple silicon. When the image, sensitivity and complete star list match, the workbench reuses photometry for single-image renders. This also speeds up strength adjustments. Large far-field calculations use less memory and write less temporary data. Optical sampling and L/RGB calibration are unchanged. Existing presets still work.
+**1.9.0.0013 (macOS / Windows x64)** Faster star detection, photometry and spike rendering. When the image, sensitivity and complete star list match, the workbench reuses photometry for single-image renders. This also speeds up strength adjustments. Large far-field calculations use less memory and write less temporary data. Windows users upgrading from 0008 can now use disk storage for individual RGB far-field channels when memory is limited. Optical sampling and L/RGB calibration are unchanged. Existing presets still work.
 
 **1.9.0.0011 r2 (macOS)** Fixes a `Permission denied` error when reading the module signature after installing the first 0011 package. If you saw this error, check for updates, install the latest version and restart PixInsight. The module, its signature and rendering results are unchanged.
 

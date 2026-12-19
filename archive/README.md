@@ -15,6 +15,7 @@ archive/<模块内部版本>/<平台>/
 - [macOS arm64 1.9.0.0011 r1（签名文件权限错误，请勿安装）](1.9.0.0011/macos-arm64/restricted-permissions-r1/)
 - [macOS arm64 1.9.0.0009](1.9.0.0009/macos-arm64/)
 - [macOS arm64 1.9.0.0008](1.9.0.0008/macos-arm64/)
+- [Windows x64 1.9.0.0008](1.9.0.0008/windows-x64/)
 - [macOS arm64 1.9.0.0007](1.9.0.0007/macos-arm64/)
 - [Windows x64 1.9.0.0007](1.9.0.0007/windows-x64/)
 - [macOS arm64 1.9.0.0006](1.9.0.0006/macos-arm64/)

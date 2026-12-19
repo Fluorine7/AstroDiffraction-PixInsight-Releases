@@ -13,13 +13,13 @@
       </package>
    </platform>
    <platform os="windows" arch="x64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.9.0.0008-windows-x64.zip" sha1="189593ff09696ad8c863a630163e7512a0d100a0" type="module" releaseDate="20261216180807">
-         <title>AstroDiffraction V1.9.0.0008 (Windows x64)</title>
+      <package fileName="AstroDiffraction-1.9.0.0013-windows-x64.zip" sha1="1d173973d1bc250649f074989629133ac9e84f5e" type="module" releaseDate="20261219160921">
+         <title>AstroDiffraction V1.9.0.0013 (Windows x64)</title>
          <description>
-            <p>Faster first renders for long diffraction spikes. This release accelerates far-field sensor integration and parallelizes the direct rendering of large kernels. The FFT grid, wavelength sampling and per-pixel addition order are unchanged.</p>
+            <p>Faster star detection, photometry and rendering. The workbench reuses photometry when the image, sensitivity and star list match. Large RGB far-field calculations can use temporary files when memory is limited. Optical sampling and L/RGB calibration are unchanged.</p>
             <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later on Windows x64.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="Fluorine7" timestamp="2026-12-19T13:35:51.102Z" encoding="Base64">niN4A1uE6qdNTyfkan5W/67mocVMAi/7Q5loTE75BOBU0/BX5xTyBkVnKg7Ys39VJaZtouQ3I2jkNYP3btk1DQ==</Signature>
+<Signature developerId="Fluorine7" timestamp="2026-12-19T16:09:26.181Z" encoding="Base64">SqG8D3MhpaPuM9h4VkpO7jGX0e1Ujk5nHSk3w2dEuUAVssjec6Wqxt6soT4kGtjKrbQlnvYCs6dY6+54sq2XAQ==</Signature>
