@@ -4,10 +4,10 @@
       <p>AstroDiffraction for PixInsight — native diffraction-spike Process by Fluorine Zhu.</p>
    </description>
    <platform os="macosx" arch="arm64" version="1.9.5:99.99.99">
-      <package fileName="AstroDiffraction-1.9.0.0009-macos-arm64.zip" sha1="ecc384fae3869b7e6a2f6821b0b7545b4ddce2c8" type="module" releaseDate="20261218084207">
-         <title>AstroDiffraction V1.9.0.0009 (macOS Apple Silicon)</title>
+      <package fileName="AstroDiffraction-1.9.0.0011-macos-arm64.zip" sha1="bcd4be3e6036f04d865b8b4e54d5ef5ea98a92ae" type="module" releaseDate="20261219084321">
+         <title>AstroDiffraction V1.9.0.0011 (macOS Apple Silicon)</title>
          <description>
-            <p>On systems with limited memory, AstroDiffraction can store RGB kernels in temporary files during far-field rendering. Optical sampling and spike length are preserved. The Process Console now reports details of memory and disk errors.</p>
+            <p>Faster star detection, photometry and rendering of long diffraction spikes on Apple silicon. Far-field FFTs reuse memory while preserving the FFT grid, wavelength sampling, spike length and L/RGB calibration.</p>
             <p>Use on linear images after color balance and BXT. Includes documentation and licenses. Process &gt; Convolution &gt; AstroDiffraction. Requires PixInsight 1.9.5 or later and macOS 14 or later.</p>
          </description>
       </package>
@@ -22,4 +22,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="Fluorine7" timestamp="2026-12-18T08:42:25.885Z" encoding="Base64">3YeaJ8qdm/WGgo5DZbeZHaIdxudjKjnowQhZn+CdWNDjDQuvl2WhSepE3/xQMWjYReW/hSHTA1o7qQN5bQStDw==</Signature>
+<Signature developerId="Fluorine7" timestamp="2026-12-19T08:43:27.252Z" encoding="Base64">n+zZrulSUIuPkcvLOS133smyRcmIHUxbHqS1j78km9X2PPvz/CokYjjhhlWlKtqm4ueH4L/uKKlCOLO1IdEzAQ==</Signature>

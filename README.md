@@ -4,13 +4,13 @@
 
 ## 中文
 
-AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS 版为 **1.9.0.0009**，Windows 版为 **1.9.0.0008**，适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
+AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS 版为 **1.9.0.0011**，Windows 版为 **1.9.0.0008**，适用于 **PixInsight 1.9.5 及以上版本**。模块和更新索引均使用 **Fluorine7 CPD 开发者身份**签名。
 
 **请在完成色彩平衡和 BXT 后、拉伸之前使用，图像须保持线性。**
 
 | 平台 | 安装包 |
 | --- | --- |
-| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0009-macos-arm64.zip) |
+| macOS 14 及以上，Apple Silicon | [下载 macOS 版](AstroDiffraction-1.9.0.0011-macos-arm64.zip) |
 | Windows x64 | [下载 Windows 版](AstroDiffraction-1.9.0.0008-windows-x64.zip) |
 
 暂不提供 Linux 或 Intel Mac 安装包。
@@ -29,6 +29,8 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS �
 手动安装：完整解压对应平台的 ZIP，在 **Process → Modules → Install Modules** 中搜索解压包的 `bin/`。请保留模块旁的 `.xsgn` 签名文件和 `doc/tools/AstroDiffraction/` 文档目录。内置预设无需另行下载。
 
 ### 最近更新
+
+**1.9.0.0011 (macOS)** 星点检测、测光和首次远场 FFT 更快，调整星芒强度后再次生成也更快。FFT 网格、波长采样、星芒长度和 L/RGB 标定保持不变，可沿用现有预设。
 
 **1.9.0.0009 (macOS)** 内存紧张时，程序会将 RGB 远场衍射核分通道暂存到系统临时目录，保留原有光学采样和星芒长度。磁盘读写可能延长生成时间。进程控制台会显示内存或临时磁盘空间不足的具体原因。
 
@@ -58,13 +60,13 @@ AstroDiffraction 用于为 PixInsight 图像添加衍射星芒。当前 macOS �
 
 ## English
 
-AstroDiffraction adds diffraction spikes to images in PixInsight. The current versions are **1.9.0.0009** for macOS and **1.9.0.0008** for Windows. Both require **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
+AstroDiffraction adds diffraction spikes to images in PixInsight. The current versions are **1.9.0.0011** for macOS and **1.9.0.0008** for Windows. Both require **PixInsight 1.9.5 or later**. Modules and the update index are signed with the **Fluorine7 CPD identity**.
 
 **Use it after color balance and BXT, before stretching, while the image is still linear.**
 
 | Platform | Package |
 | --- | --- |
-| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0009-macos-arm64.zip) |
+| macOS 14 or later, Apple Silicon | [Download for macOS](AstroDiffraction-1.9.0.0011-macos-arm64.zip) |
 | Windows x64 | [Download for Windows](AstroDiffraction-1.9.0.0008-windows-x64.zip) |
 
 Linux and Intel Mac packages are not available.
@@ -83,6 +85,8 @@ Linux and Intel Mac packages are not available.
 For manual installation, extract the entire ZIP and search its `bin/` directory under **Process → Modules → Install Modules**. Keep the module's `.xsgn` signature file and the `doc/tools/AstroDiffraction/` directory. Built-in presets need no separate download.
 
 ### Recent updates
+
+**1.9.0.0011 (macOS)** Star detection, photometry and the first far-field FFT run faster. Changing spike strength and rendering again also takes less time. The FFT grid, wavelength sampling, spike length and L/RGB calibration are unchanged. Existing presets work as before.
 
 **1.9.0.0009 (macOS)** When memory is limited, AstroDiffraction can store RGB far-field kernels one channel at a time in the system temporary directory. This preserves optical sampling and spike length but can increase rendering time. The Process Console now reports details of memory and temporary disk space errors.
 
